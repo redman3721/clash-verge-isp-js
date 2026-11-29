@@ -2,7 +2,7 @@
 
 用机场节点连接住宅 SOCKS5，让指定网站看到你的住宅 IP。也可以手动切换，让全部公网流量走住宅出口。
 
-**[打开脚本](./redman-clash.js)** · [查看纯文本](https://raw.githubusercontent.com/redman3721/redman-clash-verge-script/main/redman-clash.js)
+**[打开脚本](./redman-clash.js)** · [查看纯文本](https://raw.githubusercontent.com/redman3721/clash-verge-isp-js/main/redman-clash.js)
 
 ## 使用方法
 
